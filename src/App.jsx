@@ -1,29 +1,35 @@
-import './App.css';
-
-function App() {
+export default function PaginaSemanica(){
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src="Octocat.png" className="App-logo" alt="logo" />
-        <p>
-          GitHub Codespaces <span className="heart">♥️</span> React
-        </p>
-        <p className="small">
-          Edit <code>src/App.jsx</code> and save to reload.
-        </p>
-        <p>
-          <a
-            className="App-link"
-            href="https://reactjs.org"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Learn React
-          </a>
-        </p>
+    <div>
+      <header>
+        <h1>Meu site</h1>
+        <p>Exemplo de tags senânicas com React</p>
       </header>
+
+      <nav>
+        <a href="#">Inicio</a> | <a href="#">Sobre</a> | <a href="#">Contato</a>
+      </nav>
+
+      <main>
+        <ssection>
+          <h2>Seção principal</h2>
+          <p>Aqui fica o conteúdo principal da página.</p>
+        </ssection>
+
+        <article>
+          <h2>Notícias</h2>
+          <p>Este artigo mostra um conteúdo independente.</p>
+        </article>
+
+        <aside>
+          <h3>Irformação extra</h3>
+          <p>Esse espaço pode mostrar avisos ou links auxiliares.</p>
+        </aside>
+      </main>
+
+      <footer>
+        <p>Rodapé da pagina</p>
+      </footer>
     </div>
   );
 }
-
-export default App;
